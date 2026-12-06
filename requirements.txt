@@ -1,0 +1,22 @@
+# torch / torchvision: install manually to match your CUDA version
+numpy
+opencv-python
+pillow
+scipy
+scikit-image
+scikit-learn==0.24.2
+imgaug
+albumentations==0.5.2
+pyyaml
+omegaconf
+hydra-core==1.1.0
+pytorch-lightning==1.2.9
+timm
+einops
+tqdm
+pandas
+matplotlib
+joblib
+easydict
+webdataset
+# optional: detectron2 (only for segmentation-aware masks / evaluation)

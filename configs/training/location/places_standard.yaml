@@ -1,0 +1,6 @@
+# @package _group_
+# Fill in the paths below before training (see README "Prepare training and testing data").
+data_root_dir: /path/to/places_standard_dataset/   # TODO: set to your dataset root (contains train_256/, val_256/, evaluation/)
+out_root_dir: ./experiments                        # TODO: set to where checkpoints and logs should be saved
+tb_dir: ./tb_logs/
+pretrained_models: ./
