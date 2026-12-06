@@ -56,10 +56,10 @@ CUDA_VISIBLE_DEVICES=0 python3 bin/predict.py \
 
 ## Pretrained models
 
-| Dataset | Stage | Checkpoint | Link |
-|---|---|---|---|
-| Places | S2 | `places-S2-e107_2444.ckpt` | Coming soon |
-| CelebA-HQ | S2 | `celeba-S2-e11.ckpt` | Coming soon |
+| Dataset | Stage | Link |
+|---|---|---|
+| Places | S2 | Coming soon |
+| CelebA-HQ | S2 | Coming soon |
 
 Rename the downloaded file to `models/last.ckpt` and use the matching `config.yaml`
 (ready-made configs are provided under `experiments/GDAformerS2-{celeba,place2}/config.yaml`).
